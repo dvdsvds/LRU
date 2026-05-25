@@ -98,4 +98,3 @@ install(FILES
     "${CMAKE_CURRENT_BINARY_DIR}/lruConfigVersion.cmake"
     DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/lru
 )
-.cache
